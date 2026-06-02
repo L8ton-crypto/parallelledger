@@ -2,13 +2,12 @@ import { NextRequest, NextResponse } from "next/server";
 import { ensureDb, sql } from "@/lib/db";
 import { parseTranscript } from "@/lib/parser";
 import { cookies } from "next/headers";
-import { randomUUID } from "crypto";
 
 export const runtime = "edge";
 
 function newOwnerId(): string {
   try {
-    return randomUUID();
+    return crypto.randomUUID();
   } catch {
     return `o-${Math.random().toString(36).slice(2)}-${Date.now().toString(36)}`;
   }
