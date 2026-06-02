@@ -49,7 +49,7 @@ export default function HomePage() {
           Audit timeline for Claude Code Dynamic Workflow runs
         </h1>
         <p className="mt-2 text-neutral-400 max-w-2xl">
-          Drop a session transcript, get a vertical-time map of every subagent, tool call, and file write. Click any node for the prompt, output, or diff. Export as a markdown audit log to paste into a PR.
+          Drop a session transcript, get a vertical-time map of every subagent, tool call and file write. Click any node for the prompt, output or diff. Export as a markdown audit log to paste into a PR.
         </p>
         <div className="mt-3 flex gap-3 text-sm">
           <a href="/demo" className="rounded bg-violet-600 hover:bg-violet-500 px-3 py-1.5 text-white">

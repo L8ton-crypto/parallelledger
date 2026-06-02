@@ -2,7 +2,7 @@
 
 Audit timeline for Claude Code Dynamic Workflow runs.
 
-Upload a session transcript (JSONL), get a vertical-time swimlane map of every subagent, tool call, and file write. Click any node for the prompt, output, or diff. Export as markdown for the PR audit log.
+Upload a session transcript (JSONL), get a vertical-time swimlane map of every subagent, tool call and file write. Click any node for the prompt, output or diff. Export as markdown for the PR audit log.
 
 ## Stack
 

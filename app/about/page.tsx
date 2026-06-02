@@ -11,15 +11,15 @@ export default function AboutPage() {
         Claude Code Dynamic Workflows let one orchestrator spawn up to 1,000 parallel subagents in a single session with iterative verification and resumable state. The pitch is decomposed-and-conquered large tasks. The friction nobody is talking about: who reviews what 1,000 subagents touched, in what order, against which files. The answer today is a JSONL session log and a session id.
       </p>
       <p className="text-neutral-300 mt-3">
-        ParallelLedger renders that log as a vertical-time map. Each subagent is a swimlane. Each tool call and file write is a node. Branches mark where the orchestrator spawned a child. Click any node for the prompt, output, or diff. Filter to file writes only when you want the receipts. Export the whole run as a markdown audit log to paste into a PR.
+        ParallelLedger renders that log as a vertical-time map. Each subagent is a swimlane. Each tool call and file write is a node. Branches mark where the orchestrator spawned a child. Click any node for the prompt, output or diff. Filter to file writes only when you want the receipts. Export the whole run as a markdown audit log to paste into a PR.
       </p>
 
       <h2 className="text-lg font-medium text-neutral-100 mt-8">What it parses</h2>
       <p className="text-neutral-300 mt-2">
-        The parser accepts JSONL or a single JSON array. Each entry can be a Claude Code transcript record with type user, assistant, tool_use, or tool_result. Sessions and parent_session_id fields are read to infer subagent lanes. Task tool-use entries are treated as forks that spawn a new lane.
+        The parser accepts JSONL or a single JSON array. Each entry can be a Claude Code transcript record with type user, assistant, tool_use or tool_result. Sessions and parent_session_id fields are read to infer subagent lanes. Task tool-use entries are treated as forks that spawn a new lane.
       </p>
       <p className="text-neutral-300 mt-2">
-        The parser is tolerant. Unknown shapes are skipped, malformed lines are dropped, and the rest of the timeline still renders. If your transcript format is different and you want it supported, file the gap on the kanban.
+        The parser is tolerant. Unknown shapes are skipped, malformed lines are dropped and the rest of the timeline still renders. If your transcript format is different and you want it supported, file the gap on the kanban.
       </p>
 
       <h2 className="text-lg font-medium text-neutral-100 mt-8">What it does not do</h2>

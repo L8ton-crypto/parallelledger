@@ -5,7 +5,7 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 
 export const metadata: Metadata = {
   title: "ParallelLedger - audit timeline for Claude Code dynamic-workflow runs",
-  description: "Render every subagent, tool call, and file write from a Claude Code Dynamic Workflow session as a vertical-time swimlane map. Free, no signup.",
+  description: "Render every subagent, tool call and file write from a Claude Code Dynamic Workflow session as a vertical-time swimlane map. Free, no signup.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

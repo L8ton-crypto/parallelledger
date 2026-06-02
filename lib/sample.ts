@@ -19,7 +19,7 @@ export const SAMPLE_RUN: ParsedRun = {
   ],
   nodes: [
     { id: "n-0", subagentId: 0, parentSubagentId: null, order: 1, type: "message",
-      prompt: "Review pull request 42 across security, performance, correctness, and dark-mode/mobile parity in parallel. Summarise the findings as a single comment.",
+      prompt: "Review pull request 42 across security, performance, correctness and dark-mode/mobile parity in parallel. Summarise the findings as a single comment.",
       startedAtMs: 0, durationMs: 0, title: "PR42 parallel review request" },
     { id: "n-1", subagentId: 0, parentSubagentId: null, order: 2, type: "file_read",
       toolName: "Read", filePath: "/repo/app/api/runs/route.ts",

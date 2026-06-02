@@ -231,7 +231,7 @@ function NodeDetail({ node, run }: { node: RunNode | null; run: ParsedRun }) {
     return (
       <div className="rounded-lg border border-neutral-800 bg-neutral-900/60 p-4 text-sm text-neutral-400">
         <div className="text-neutral-300 mb-2 font-medium">Click a node</div>
-        <p className="text-neutral-500">Each node is one tool call, message, or file event in the run. Diamonds are forks and joins. Green squares are file writes. Red is error.</p>
+        <p className="text-neutral-500">Each node is one tool call, message or file event in the run. Diamonds are forks and joins. Green squares are file writes. Red is error.</p>
         <div className="mt-4 grid grid-cols-2 gap-2 text-xs">
           <Stat label="Subagents" value={String(run.subagentCount)} />
           <Stat label="Tool calls" value={String(run.toolCallCount)} />
